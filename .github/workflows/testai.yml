@@ -23,4 +23,6 @@ jobs:
   diegimas:
     needs: [bash-testai, kainos-testai]
     runs-on: ubuntu-latest
-      run: echo "Diegimas atliktas"
+    steps:
+      - name: Diegimas
+        run: echo "Diegimas atliktas"

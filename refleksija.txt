@@ -1,0 +1,33 @@
+Rasysiu be lietuvybiu, taupant laika.
+
+
+Egzaminas labai patiko, smagu ir idomu. Patinka dirbti terminale, patinka push'inti ir matyti rezultata github'e.
+
+
+Manau, kad sis egzaminas buvo kur kas paprastesnis uz praeita, nes praeitame buvo daugiau bash sintakses, reikejo daugiau atsiminti ir ieskoti. Si karta 90% egzamino buvo is to, ka mokinomes per praeitas paskutines dienas.
+
+
+Truputi nerimavau, kad kai reikes rasyti yml faila neatsiminsiu visu teisingu raktiniu zodziu (name, on push, run, steps ir t.t.), bet
+jau buvo paruostas sablonas kuri reikejo tik papildyti. 
+
+
+Egzamino uzduotis buvo gan lengva, panasi i uzduoti su oro temperatura kur taip pat buvo palikta klaida oras.sh ir labai panasus testas.
+
+
+Kur siek tiek uztrukau:
+	Rasant testa reikejo patikrinti kas bus jeigu paleisiu kaina.sh be argumentu. Ispradziu tikrinau isvesti "Naudojimas....", bet
+veliau supaprastinau testa, kad tikrintu tik koda (jeigu be argumento kodas 2, viskas gerai. Betkoks kitoks kodas negerai).
+
+	Taip pat nerimauju, kad galejau neteisingai suprasti uzduoties 2 etapo 6 punkta: "Rades klaida, testas paraso, kuria, ir baigiasi kodu 1. Jei viskas gerai, isveda Kainos patikros pavyko ir baigiasi kodu 0". Sioje vietoje nesupratau, ar reikia prideti dar viena isvesti
+kur skriptas dar karta isves kuri klaida ivyko, bet juk skriptas ir taip isveda visus testus su zaliom varnelem.
+
+	Prie testo pridejau PASS ir FAIL, kad skaiciuotu ivykusius ir neivykusius testus. Nerimauju, kad gali buti uzskaityta kaip klaida ir kad skripte yra nereikalingo kodo. Todel pasalinau PASS ir palikau tik FAIL, skripto pabaigoje patikrina ar FAIL yra 0.
+
+
+Padariau isvadas is praeito egzamino, tada pazymis buvo sumazintas, nes jame buvo nereikalingi komentarai ir kodas. Si karta skriptas minimalistinis, tik tai ko reikalavo uzduotis.
+
+
+Visa mano progresa galima atsekti per commitus, prie kiekvieno pridejau komentarus.
+
+
+Labai patinka vim. Egzaminas pasijaute kaip zaidimas, idomu!

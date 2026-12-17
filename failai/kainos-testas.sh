@@ -1,7 +1,6 @@
 #!/usr/bin/env bash
 
 
-PASS=0
 FAIL=0
 
 #tikrina be argumento
@@ -12,7 +11,6 @@ KODAS=$?
 
 if [[ $KODAS -eq 2 ]]; then
 	echo "✅ be argumentu teisingai, kodas: $KODAS"
-	(( PASS ++ ))
 else
 	echo "❌ be argumentu neteisingai, kodas: $KODAS"
 	(( FAIL++ ))
@@ -25,7 +23,6 @@ TEST=$(./kaina.sh 0)
 
 if [[ $TEST -eq 0 ]]; then
 	echo "✅ 0min: $TEST"
-	(( PASS ++ ))
 else
 	echo "❌ 0min: laukta 0, gauta $TEST"
 	(( FAIL++ ))
@@ -38,7 +35,6 @@ TEST=$(./kaina.sh 30)
 
 if [[ $TEST -eq 0 ]]; then
 	echo "✅ 30min: $TEST"
-	(( PASS ++ ))
 else
 	echo "❌ 30min: laukta 0, gauta $TEST"
 	(( FAIL++ ))
@@ -51,7 +47,6 @@ TEST=$(./kaina.sh 31)
 
 if [[ $TEST -eq 2 ]]; then
 	echo "✅ 31min: $TEST"
-	(( PASS ++ ))
 else
 	echo "❌ 31min: laukta 2, gauta $TEST"
 	(( FAIL++ ))
@@ -64,7 +59,6 @@ TEST=$(./kaina.sh 120)
 
 if [[ $TEST -eq 2 ]]; then
 	echo "✅ 120min: $TEST"
-	(( PASS ++ ))
 else
 	echo "❌ 120min: laukta 2, gauta $TEST"
 	(( FAIL++ ))
@@ -77,7 +71,6 @@ TEST=$(./kaina.sh 121)
 
 if [[ $TEST -eq 5 ]]; then
 	echo "✅ 121min: $TEST"
-	(( PASS ++ ))
 else
 	echo "❌ 121min: laukta 5, gauta $TEST"
 	(( FAIL++ ))

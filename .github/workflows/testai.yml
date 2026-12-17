@@ -11,3 +11,11 @@ jobs:
       - name: Failo patikros
         run: ./testai.sh
         working-directory: failai
+
+  kainos-testai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Kainos patikros
+        run: ./kainos-testas.sh
+        working-directory: failai
